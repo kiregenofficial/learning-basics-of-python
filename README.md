@@ -13,7 +13,7 @@ Started: 10.04.2026
 
 ### Progress  
 * [x] Introduction
-* [ ] Basic data types
+* [x] Basic data types
 * [ ] Variables & operators
 * [ ] Sequence types
 * [ ] Sets & dictionaries
