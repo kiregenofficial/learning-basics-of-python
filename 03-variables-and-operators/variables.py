@@ -18,3 +18,17 @@ variable = 'meow'
 # Memory allocation is dynamic and everything deletes automatically
 # Worth noting that there are no restrictions on the variable capacity
 speedOfLight = 299792458
+
+# It is possible to assign an object to multiple variables at once
+varA = varB = 10
+print(varA, varB)
+
+# Python allows to swap the values of the variables in a single operation
+varA, varB = 10, 12
+varA, varB = varB, varA
+
+# And usual shortcut assignments (+=, *=, ...) are also available
+varA = 12
+varA += 1
+
+
