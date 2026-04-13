@@ -14,7 +14,7 @@ Started: 10.04.2026
 ### Progress  
 * [x] Introduction
 * [x] Basic data types
-* [ ] Variables & operators
+* [x] Variables & operators
 * [ ] Sequence types
 * [ ] Sets & dictionaries
 * [ ] Control flow
